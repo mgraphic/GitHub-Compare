@@ -1,0 +1,7 @@
+# Ignore generated comparison and export files
+followers.csv
+following.csv
+id_comparison.json
+mutual_ids.txt
+followers_only_ids.txt
+following_only_ids.txt
